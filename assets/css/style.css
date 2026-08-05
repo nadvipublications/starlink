@@ -50,12 +50,8 @@ body {
   order: 2;
 }
 
-.home-page #main > #primary-digital-services {
-  order: 3;
-}
-
 .home-page #main > #company-intro {
-  order: 4;
+  order: 3;
 }
 
 .home-page #main > #portfolio-preview {
@@ -324,7 +320,7 @@ body {
 }
 
 .section-pad {
-  padding: 84px 0;
+  padding: 58px 0;
 }
 
 .section-soft {
@@ -333,14 +329,21 @@ body {
 
 .section-title {
   max-width: 760px;
-  margin-bottom: 2.2rem;
+  margin-bottom: 1.5rem;
 }
 
 .section-title h2 {
-  color: var(--sl-blue);
+  color: #111820;
   font-weight: 800;
   font-size: clamp(2rem, 4vw, 3rem);
   margin: 0.45rem 0 0.85rem;
+}
+
+.company-intro-copy h2 {
+  color: #111820;
+  font-family: "Montserrat", Arial, sans-serif;
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 800;
 }
 
 .section-title p {
@@ -445,7 +448,7 @@ body {
 
 .package-card-img {
   width: 100%;
-  height: 190px;
+  height: 165px;
   object-fit: cover;
 }
 
@@ -454,7 +457,7 @@ body {
   flex: 1;
   flex-direction: column;
   align-items: flex-start;
-  padding: 1.6rem;
+  padding: 1.25rem;
 }
 
 .package-card h3 {
@@ -496,12 +499,22 @@ body {
   display: flex;
 }
 
+.why-choose-grid {
+  --bs-gutter-x: 6px;
+  --bs-gutter-y: 6px;
+}
+
 .why-choose-grid .feature-card {
   display: flex;
   align-items: flex-start;
   gap: 1rem;
   width: 100%;
-  background: var(--sl-soft);
+  min-height: 170px;
+  color: #111820;
+  border-color: rgba(7, 25, 35, 0.12);
+  background:
+    linear-gradient(rgba(255, 255, 255, 0.86), rgba(255, 255, 255, 0.86)),
+    var(--card-image) center/cover no-repeat;
 }
 
 .why-choose-grid .icon-box {
@@ -515,7 +528,7 @@ body {
 
 .why-choose-grid .feature-card p {
   align-self: flex-start;
-  color: var(--sl-primary);
+  color: #111820;
   font-size: clamp(1.05rem, 1.6vw, 1.28rem);
   line-height: 1.38;
   padding-top: 0.1rem;
@@ -783,7 +796,7 @@ body {
   }
 
   .section-pad {
-    padding: 64px 0;
+    padding: 44px 0;
   }
 }
 
