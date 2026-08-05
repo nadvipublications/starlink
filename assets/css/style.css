@@ -33,6 +33,31 @@ body {
   background: var(--sl-white);
 }
 
+.home-page #main {
+  display: flex;
+  flex-direction: column;
+}
+
+.home-page #main > section {
+  order: 10;
+}
+
+.home-page #main > #home-hero {
+  order: 1;
+}
+
+.home-page #main > #featured-services {
+  order: 2;
+}
+
+.home-page #main > #primary-digital-services {
+  order: 3;
+}
+
+.home-page #main > #company-intro {
+  order: 4;
+}
+
 .site-header,
 main,
 .site-footer {
@@ -84,9 +109,17 @@ img {
 }
 
 .site-header {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 1030;
+  width: 100%;
   background: rgba(255, 255, 255, 0.92);
   backdrop-filter: blur(16px);
   border-bottom: 1px solid rgba(230, 234, 240, 0.85);
+}
+
+body {
+  padding-top: 84px;
 }
 
 .brand-mark {
@@ -198,7 +231,8 @@ img {
 .hero-carousel,
 .hero-carousel .carousel-inner,
 .hero-carousel .carousel-item {
-  min-height: 92vh;
+  height: clamp(460px, 42vw, 590px);
+  min-height: 0;
 }
 
 .hero-slide-img {
@@ -216,28 +250,33 @@ img {
   background:
     linear-gradient(
       90deg,
-      rgba(3, 9, 12, 0.9),
-      rgba(5, 18, 24, 0.72) 48%,
-      rgba(5, 18, 24, 0.3)
+      rgba(3, 9, 12, 0.66),
+      rgba(5, 18, 24, 0.46) 48%,
+      rgba(5, 18, 24, 0.12)
     ),
-    linear-gradient(0deg, rgba(3, 9, 12, 0.42), rgba(3, 9, 12, 0));
+    linear-gradient(0deg, rgba(3, 9, 12, 0.22), rgba(3, 9, 12, 0));
 }
 
 .hero-content {
   position: relative;
   z-index: 2;
   max-width: 780px;
-  padding: 7.4rem 0 8rem;
+  padding: 5rem 0;
 }
 
-.hero h1 {
-  font-size: clamp(2.35rem, 7vw, 5.4rem);
-  line-height: 1;
+.hero h1,
+.hero h2.h1 {
+  font-family: "Montserrat", Arial, sans-serif;
+  font-size: clamp(2.1rem, 4.5vw, 4rem);
+  line-height: 1.08;
   font-weight: 800;
   margin-bottom: 1rem;
 }
 
 .hero .lead {
+  font-family: "Poppins", Arial, sans-serif;
+  font-size: clamp(1rem, 1.35vw, 1.25rem) !important;
+  font-weight: 600;
   color: rgba(255, 255, 255, 0.9);
   max-width: 670px;
 }
@@ -682,13 +721,14 @@ img {
   }
 
   .hero-content {
-    padding: 7rem 0 6rem;
+    padding: 4.25rem 0;
   }
 
   .hero-carousel,
   .hero-carousel .carousel-inner,
   .hero-carousel .carousel-item {
-    min-height: 760px;
+    height: 520px;
+    min-height: 0;
   }
 
   .section-pad {
@@ -730,7 +770,8 @@ img {
   .hero-carousel,
   .hero-carousel .carousel-inner,
   .hero-carousel .carousel-item {
-    min-height: 690px;
+    height: 560px;
+    min-height: 0;
   }
 
   .carousel-control-prev,
