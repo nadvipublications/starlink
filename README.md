@@ -18,7 +18,7 @@ Static Bootstrap 5 business website for a Dubai-based printing and advertising c
 
 ## Launch Notes
 
-- WhatsApp quote submissions are configured to `+971527266343`.
+- WhatsApp quote submissions are configured to `+971544468807`.
 - Quote email is configured as `star06@eim.ae`.
 - New Star Links image assets are included under `assets/img/` and the original source uploads are preserved under `assets/img/new-images/`.
 - Replace the map background image with a live Google Maps embed if you want interactive map controls.

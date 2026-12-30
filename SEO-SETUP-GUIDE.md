@@ -26,8 +26,7 @@ Use the exact business information everywhere:
 
 - Star Links Advertising LLC
 - Al Qusais Plaza Building, 6th Floor, Office 613, Al Qusais Industrial Area 2, Deira, Dubai, UAE
-- +971 50 6753215
-- +971 52 7266343
+- +971 54 4468807
 - https://www.staradv.com/
 
 Add real business categories, service descriptions, opening hours, photos, products and service areas.
