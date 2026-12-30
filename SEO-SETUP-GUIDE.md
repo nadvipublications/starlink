@@ -2,14 +2,14 @@
 
 ## 1. Verify the domain in Google Search Console
 
-Open Google Search Console, add the domain property for `starlinks.ae`, and verify it using DNS TXT verification through the domain provider. A URL-prefix property for `https://www.starlinks.ae/` can also be added after the domain property.
+Open Google Search Console, add the domain property for `starlinks.ae`, and verify it using DNS TXT verification through the domain provider. A URL-prefix property for `https://www.staradv.com/` can also be added after the domain property.
 
 ## 2. Submit the XML sitemap
 
 After verification, submit:
 
 ```
-https://www.starlinks.ae/sitemap.xml
+https://www.staradv.com/sitemap.xml
 ```
 
 ## 3. Request indexing for important pages
@@ -28,7 +28,7 @@ Use the exact business information everywhere:
 - Al Qusais Plaza Building, 6th Floor, Office 613, Al Qusais Industrial Area 2, Deira, Dubai, UAE
 - +971 50 6753215
 - +971 52 7266343
-- https://www.starlinks.ae/
+- https://www.staradv.com/
 
 Add real business categories, service descriptions, opening hours, photos, products and service areas.
 
