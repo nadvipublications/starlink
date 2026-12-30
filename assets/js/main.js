@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  const WHATSAPP_NUMBER = "971527266343";
+  const WHATSAPP_NUMBER = "971544468807";
   const QUOTE_EMAIL = "star06@eim.ae";
 
   const navLinks = document.querySelectorAll(".navbar-nav .nav-link");
