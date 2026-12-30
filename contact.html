@@ -264,6 +264,7 @@
           </div>
           <div class="row mt-5">
             <div class="col-12 reveal">
+              <div class="position-relative">
               <iframe
                 class="map-frame"
                 title="Star Links Advertising LLC Google Map Location"
@@ -271,6 +272,22 @@
                 referrerpolicy="no-referrer-when-downgrade"
                 src="https://www.google.com/maps?q=25.2796806%2C55.3856864&amp;z=17&amp;hl=en&amp;output=embed"
               ></iframe>
+              <a href="https://maps.google.com/maps?q=25.2796806%2C55.3856864&amp;z=17&amp;hl=en"
+                 target="_blank" rel="noopener noreferrer"
+                 class="position-absolute start-50 translate-middle-x bg-white rounded-3 shadow-sm text-center text-decoration-none fw-bold"
+                 style="bottom:calc(50% + 42px);width:max-content;max-width:94%;padding:7px 11px;font-size:clamp(13px, 2vw, 15px);line-height:1.3;color:#153653;border:1px solid #dae1e6"
+                 title="Open office location in Google Maps">Star Links Advertising LLC</a>
+              <script>
+                (() => {
+                  const label = document.currentScript.previousElementSibling;
+                  const map = label.previousElementSibling;
+                  // Keep the label away from the center once visitors start exploring the map.
+                  window.addEventListener("blur", () => setTimeout(() => {
+                    if (document.activeElement === map) label.className = "d-block text-center fw-bold";
+                  }, 0));
+                })();
+              </script>
+              </div>
             </div>
           </div>
         </div>
