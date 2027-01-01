@@ -25,7 +25,7 @@ Create a GA4 property, get the Measurement ID, and add the official Google tag t
 Use the exact business information everywhere:
 
 - Star Links Advertising LLC
-- PTCL Building 1st Floor Off:111, Al Qusais Industrial Area 2, Deira Dubai UAE
+- PTC Building 1st Floor Off:111, Al Qusais Industrial Area 2, Deira Dubai UAE
 - +971 54 4468807
 - https://www.staradv.com/
 
